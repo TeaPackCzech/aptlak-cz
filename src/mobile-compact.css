@@ -1,0 +1,140 @@
+/* Compact mobile layout, loaded after the hero and partner styles. */
+@media (max-width: 900px) {
+  .content-section { padding: 40px var(--pad); }
+  .section-heading { margin-bottom: 22px; }
+  .section-heading h2 { font-size: 36px; margin-top: 10px; }
+  .section-heading > p,
+  .section-heading > div > p:not(.eyebrow) { margin-top: 12px; line-height: 1.55; }
+  .contact { padding-bottom: 0; }
+  .contact-main h2 { font-size: 36px; margin: 12px 0; }
+  .contact-main .button { margin-top: 16px; }
+  .contact-details { margin-top: 24px; }
+  .contact-details > a, .contact-details > div { padding: 14px 0; }
+  .contact-details .contact-company { padding-top: 0; }
+  .contact-company h3 { font-size: 26px; }
+  .contact-ico { margin-top: 6px; font-size: 12px; }
+  .contact-details span { margin-bottom: 6px; }
+  .contact-details b { top: 29px; }
+  .contact-details > a { padding-right: 28px; }
+  .contact-billing address { font-size: 15px; line-height: 1.5; }
+  .locations { margin-top: 30px; }
+  .locations-heading { gap: 10px; margin-bottom: 16px; }
+  .locations-heading h2 { font-size: 36px; margin-top: 10px; }
+  .locations-heading > p { line-height: 1.5; }
+  .location-info { padding: 16px 18px; }
+  .location-number { margin-bottom: 6px; }
+  .location-info h3 { font-size: 26px; margin-bottom: 6px; }
+  .location-gps { min-height: 30px; }
+  .location-access { margin-top: 6px; line-height: 1.5; min-height: 0; }
+  .location-links { margin-top: 12px; gap: 10px; }
+  .contact footer { margin-top: 28px; }
+}
+
+@media (max-width: 600px) {
+  :root { --pad: 20px; }
+  html { scroll-padding-top: 64px; }
+  .header { height: 64px; grid-template-columns: 88px minmax(0, 1fr); grid-template-rows: 32px 20px; gap: 0 10px; padding-top: 6px; padding-bottom: 6px; }
+  .header > .brand { width: 88px; grid-row: 1 / 3; }
+  .header-call { font-size: 15px; min-height: 32px; padding: 0; gap: 6px; }
+  .header-call svg { width: 14px; height: 14px; }
+  .header nav { grid-column: 2; }
+  .header nav a.location-nav { font-size: 11px; padding: 3px 0; }
+  .hero { padding-top: 80px; padding-bottom: 12px; }
+  .hero-copy h1 { font-size: clamp(26px, 7.2vw, 34px); line-height: 1.08; margin: 12px 0; }
+  .hero-description { font-size: 12px; line-height: 1.5; }
+  .hero-actions { margin-top: 14px; gap: 10px 14px; flex-direction: row; align-items: center; }
+  .hero-actions .button { font-size: 11px; padding: 11px 13px; gap: 12px; min-height: 44px; }
+  .hero-actions .text-link { font-size: 10px; gap: 6px; min-height: 44px; }
+  .hero-video-wrap { margin-top: 6px; }
+  .hero-video-wrap video { max-height: 28svh; object-fit: cover; }
+  .hero-object-label { margin: 2px 0 6px; }
+  .partners { margin-top: 4px; }
+  .partners-heading { justify-content: space-between; margin-bottom: 4px; gap: 8px; min-height: 30px; }
+  .partners h2 { font-size: 11px; }
+  .partners-controls { position: static; gap: 2px; }
+  .partners-controls button { min-height: 30px; padding: 5px; font-size: 9px; }
+  .partner-slide { height: 52px; }
+  .partner-slide img { max-height: 48px; }
+  .partner-slide[data-brand="hzs"] img { max-height: 50px; }
+  .process-sticky { padding-top: 82px; padding-bottom: 20px; gap: 18px; align-content: start; }
+  .process-heading h2 { margin-top: 6px; }
+  .process-copy h3 { margin: 6px 0; }
+  .process-copy p { line-height: 1.5; }
+  .section-heading h2 { font-size: 34px; }
+  .service-row { grid-template-columns: 18px minmax(0, 1fr) 78px; gap: 8px; padding: 16px 0; }
+  .service-index { grid-column: 1; grid-row: 1; margin-top: 4px; }
+  .service-name { grid-column: 2; grid-row: 1; }
+  .service-name h3 { font-size: 20px; line-height: 1.15; margin-bottom: 5px; }
+  .service-name span { display: block; font-size: 10px; line-height: 1.4; }
+  .service-row > p { grid-column: 2 / 4; grid-row: 2; font-size: 12px; line-height: 1.5; }
+  .service-photos { grid-column: 2 / 4; grid-row: 3; gap: 6px; }
+  .service-action { grid-column: 3; grid-row: 1; align-self: start; justify-content: flex-end; }
+  .service-row .service-inquiry { width: 78px; height: 44px; font-size: 11px; gap: 8px; }
+  .service-inquiry span:last-child { font-size: 20px; }
+}
+
+@media (max-width: 370px) {
+  :root { --pad: 16px; }
+  .header { grid-template-columns: 76px minmax(0, 1fr); }
+  .header > .brand { width: 76px; }
+  .header-call { font-size: 14px; }
+  .hero-actions { gap: 4px 10px; }
+  .hero-actions .text-link { font-size: 9px; }
+  .service-name h3 { font-size: 18px; }
+  .contact-company h3 { font-size: 23px; }
+}
+
+@media (max-width: 600px) and (max-height: 650px) {
+  .hero { padding-top: 74px; padding-bottom: 8px; }
+  .hero-copy h1 { font-size: 25px; margin: 8px 0; }
+  .hero-description { font-size: 11px; }
+  .hero-actions { margin-top: 8px; }
+  .hero-video-wrap video { max-height: 22svh; }
+  .partner-slide { height: 44px; }
+  .partner-slide img, .partner-slide[data-brand="hzs"] img { max-height: 42px; }
+}
+
+/* A portrait intro fills the currently visible browser viewport. Copy and logos
+   keep their natural size; the film takes all remaining height. */
+:root { --hero-header-height: 96px; }
+@media (max-width: 900px) { :root { --hero-header-height: 76px; } }
+@media (max-width: 600px) { :root { --hero-header-height: 64px; } }
+@media (orientation: portrait) {
+  .hero {
+    height: 100svh;
+    height: 100dvh;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: calc(var(--hero-header-height) + 16px) var(--pad) max(12px, env(safe-area-inset-bottom));
+    gap: 0;
+  }
+  .hero-copy { order: 0; width: 100%; max-width: none; flex: 0 0 auto; padding: 0; }
+  .hero-copy h1 { font-size: clamp(26px, 3.8dvh, 48px); margin: 12px 0; line-height: 1.08; }
+  .hero-description { max-width: 100%; }
+  .hero-video-wrap {
+    order: 1; position: relative; top: auto; right: auto; left: auto; transform: none;
+    flex: 1 1 0; min-height: 0; width: calc(100% + 2 * var(--pad));
+    margin: 8px calc(-1 * var(--pad)) 0;
+    mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 7%, #000 90%, transparent);
+  }
+  .hero-video-wrap video { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; object-fit: cover; object-position: 25% center; }
+  .hero-object-label { order: 2; position: static; flex: 0 0 auto; justify-content: center; margin: 6px 0; }
+  .partners { order: 3; position: relative; left: auto; right: auto; bottom: auto; flex: 0 0 auto; width: 100%; margin: 0; }
+  .partners-heading { position: relative; justify-content: space-between; min-height: 30px; margin-bottom: 6px; }
+  .partners-controls { position: static; }
+  .partner-slide { height: clamp(56px, 8dvh, 100px); }
+  .partner-slide img { max-width: min(180px, 100%); max-height: clamp(52px, 7.5dvh, 94px); }
+  .partner-slide[data-brand="hzs"] img { max-height: clamp(52px, 7.5dvh, 94px); }
+}
+@media (orientation: portrait) and (max-width: 600px) and (max-height: 650px) {
+  .hero { padding-top: calc(var(--hero-header-height) + 10px); padding-bottom: 8px; }
+  .hero-copy h1 { font-size: 25px; margin: 8px 0; }
+  .hero-actions { flex-wrap: nowrap; gap: 8px; }
+  .hero-actions .button { font-size: 10px; gap: 6px; padding: 10px; }
+  .hero-actions .text-link { font-size: 9px; gap: 4px; }
+  .partners-heading { margin-bottom: 2px; }
+  .partner-slide { height: 50px; }
+  .partner-slide img, .partner-slide[data-brand="hzs"] img { max-height: 46px; }
+}

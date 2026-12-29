@@ -1,0 +1,536 @@
+{
+  "count": 22,
+  "brands": [
+    {
+      "brand": "THT Polička",
+      "file": "tht.svg",
+      "sourceUrl": "https://www.tht.cz/wp-content/uploads/2023/10/logo-blok.svg",
+      "sourcePage": "https://www.tht.cz/",
+      "sourceFilename": "tht.svg",
+      "sourceFile": "public/partners/tht.svg",
+      "sourceSha256": "f2e3f3ad61ccf51e90125a318667134dce005d95a5765832897bbaf7e1fac932",
+      "finalSha256": "f2e3f3ad61ccf51e90125a318667134dce005d95a5765832897bbaf7e1fac932",
+      "sourceDimensions": {
+        "width": "1051.448px",
+        "height": "673.467px",
+        "viewBox": "-104.438 673.276 1051.448 673.467",
+        "viewBoxPixels": [
+          -104.438,
+          673.276,
+          1051.448,
+          673.467
+        ]
+      },
+      "finalDimensions": {
+        "width": "1051.448px",
+        "height": "673.467px",
+        "viewBox": "-104.438 673.276 1051.448 673.467",
+        "viewBoxPixels": [
+          -104.438,
+          673.276,
+          1051.448,
+          673.467
+        ]
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "SŽDC",
+      "file": "szdc.svg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sprava_zeleznicni_dopravni_cesty.svg",
+      "sourcePage": "https://www.spravazeleznic.cz/",
+      "sourceFilename": "szdc.svg",
+      "sourceFile": "public/partners/szdc.svg",
+      "sourceSha256": "abe707ead1312030d5839d07cd3e93848456520c57ccdab3a25ff7b6f814cbe5",
+      "finalSha256": "abe707ead1312030d5839d07cd3e93848456520c57ccdab3a25ff7b6f814cbe5",
+      "sourceDimensions": {
+        "width": "1024",
+        "height": "552",
+        "viewBox": "-10.115625 -10.115625 662.45293 357.41875",
+        "viewBoxPixels": [
+          -10.115625,
+          -10.115625,
+          662.45293,
+          357.41875
+        ]
+      },
+      "finalDimensions": {
+        "width": "1024",
+        "height": "552",
+        "viewBox": "-10.115625 -10.115625 662.45293 357.41875",
+        "viewBoxPixels": [
+          -10.115625,
+          -10.115625,
+          662.45293,
+          357.41875
+        ]
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "Škoda Transportation",
+      "file": "skoda.png",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/%C5%A0koda_Transportation_logo.png",
+      "sourcePage": "https://www.skodagroup.com/",
+      "sourceFilename": "skoda.png",
+      "sourceFile": "public/partners/skoda.png",
+      "sourceSha256": "7aa51127b55f6ddeb92bbb6e48d85b563655fc9b897235d732b98fad69b986a9",
+      "finalSha256": "7aa51127b55f6ddeb92bbb6e48d85b563655fc9b897235d732b98fad69b986a9",
+      "sourceDimensions": {
+        "Width": 529,
+        "Height": 188
+      },
+      "finalDimensions": {
+        "Width": 529,
+        "Height": 188
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "CZ LOKO",
+      "file": "cz-loko.png",
+      "sourceUrl": "https://www.czloko.cz/web/czloko/img/logo.png",
+      "sourcePage": "https://www.czloko.cz/",
+      "sourceFilename": "cz-loko.png",
+      "sourceFile": "public/partners/cz-loko.png",
+      "sourceSha256": "1dea5905a67158e99fa3e7456c62b3b106a9476e821decc7c7484567b54d0e8e",
+      "finalSha256": "1dea5905a67158e99fa3e7456c62b3b106a9476e821decc7c7484567b54d0e8e",
+      "sourceDimensions": {
+        "Width": 365,
+        "Height": 90
+      },
+      "finalDimensions": {
+        "Width": 365,
+        "Height": 90
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "HZS ČR",
+      "file": "hzs.png",
+      "sourceUrl": "https://archiv.hzscr.gov.cz/soubor/znak-zip.aspx (HZS CR_RGB.png)",
+      "sourcePage": "https://hzscr.gov.cz/",
+      "sourceFilename": "hzs.png",
+      "sourceFile": "public/partners/hzs.png",
+      "sourceSha256": "7b6c730155755a19d6ee5a90689faa3ec21726d1f1423305c029ca5b311c0d43",
+      "finalSha256": "7b6c730155755a19d6ee5a90689faa3ec21726d1f1423305c029ca5b311c0d43",
+      "sourceDimensions": {
+        "Width": 905,
+        "Height": 1261
+      },
+      "finalDimensions": {
+        "Width": 905,
+        "Height": 1261
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "HOBES",
+      "file": "hobes.gif",
+      "sourceUrl": "https://3aad56db51.clvaw-cdnwnd.com/7b17ec91304bf3bec5f03b90d3be79e2/200000031-c4367c4369/hobes.gif?ph=3aad56db51",
+      "sourcePage": "https://www.aptlak.cz/projekty/",
+      "sourceFilename": "hobes.gif",
+      "sourceFile": "public/partners/originals/hobes.gif",
+      "sourceSha256": "a3edff801c9bb65ffb3a2a63d6fad0c16612079398d8b38c770a1c50ad8f3429",
+      "finalSha256": "a3edff801c9bb65ffb3a2a63d6fad0c16612079398d8b38c770a1c50ad8f3429",
+      "sourceDimensions": {
+        "Width": 163,
+        "Height": 83
+      },
+      "finalDimensions": {
+        "Width": 163,
+        "Height": 83
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "KOBIT",
+      "file": "kobit.png",
+      "sourceUrl": "https://3aad56db51.clvaw-cdnwnd.com/7b17ec91304bf3bec5f03b90d3be79e2/200000019-7561475615/kobit-5.png?ph=3aad56db51",
+      "sourcePage": "https://www.aptlak.cz/projekty/",
+      "sourceFilename": "kobit-5.png",
+      "sourceFile": "public/partners/originals/kobit-5.png",
+      "sourceSha256": "1628fc37c5a49aa42203716ad44e493f7d481ef31cf4bfdc3534ab30c5d742f1",
+      "finalSha256": "1628fc37c5a49aa42203716ad44e493f7d481ef31cf4bfdc3534ab30c5d742f1",
+      "sourceDimensions": {
+        "Width": 158,
+        "Height": 82
+      },
+      "finalDimensions": {
+        "Width": 158,
+        "Height": 82
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "Ravensburger",
+      "file": "ravensburger.jpeg",
+      "sourceUrl": "https://3aad56db51.clvaw-cdnwnd.com/7b17ec91304bf3bec5f03b90d3be79e2/200000033-bf469bf46b/03-2017_Ravensburger_Marken_-_Produkte_Ravensburger_Stage_02_365x365px.jpeg?ph=3aad56db51",
+      "sourcePage": "https://www.aptlak.cz/projekty/",
+      "sourceFilename": "03-2017_Ravensburger_Marken_-_Produkte_Ravensburger_Stage_02_365x365px.jpeg",
+      "sourceFile": "public/partners/originals/03-2017_Ravensburger_Marken_-_Produkte_Ravensburger_Stage_02_365x365px.jpeg",
+      "sourceSha256": "fa46ddca45a20d7d824f1dee23b417e1263f1278ca7e1a526e8709c2291380ad",
+      "finalSha256": "fa46ddca45a20d7d824f1dee23b417e1263f1278ca7e1a526e8709c2291380ad",
+      "sourceDimensions": {
+        "Width": 365,
+        "Height": 365
+      },
+      "finalDimensions": {
+        "Width": 365,
+        "Height": 365
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "GDK",
+      "file": "gdk.png",
+      "sourceUrl": "https://3aad56db51.clvaw-cdnwnd.com/7b17ec91304bf3bec5f03b90d3be79e2/200000034-c94f2c94f4/gdk.png?ph=3aad56db51",
+      "sourcePage": "https://www.aptlak.cz/projekty/",
+      "sourceFilename": "gdk.png",
+      "sourceFile": "public/partners/originals/gdk.png",
+      "sourceSha256": "8ef13ca3b491f1e0586c6a95905dc25ce76b8ba42425de085b62dd44b3253ba1",
+      "finalSha256": "8ef13ca3b491f1e0586c6a95905dc25ce76b8ba42425de085b62dd44b3253ba1",
+      "sourceDimensions": {
+        "Width": 242,
+        "Height": 65
+      },
+      "finalDimensions": {
+        "Width": 242,
+        "Height": 65
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "GLOCAR",
+      "file": "glocar.jpeg",
+      "sourceUrl": "https://3aad56db51.clvaw-cdnwnd.com/7b17ec91304bf3bec5f03b90d3be79e2/200000032-2039a2039d/glocar.jpeg?ph=3aad56db51",
+      "sourcePage": "https://www.aptlak.cz/projekty/",
+      "sourceFilename": "glocar.jpeg",
+      "sourceFile": "public/partners/originals/glocar.jpeg",
+      "sourceSha256": "d63937716cdfa7ef8b8616be4f1f9313eabc7dd0cd83ce504482d8152833f941",
+      "finalSha256": "d63937716cdfa7ef8b8616be4f1f9313eabc7dd0cd83ce504482d8152833f941",
+      "sourceDimensions": {
+        "Width": 700,
+        "Height": 122
+      },
+      "finalDimensions": {
+        "Width": 700,
+        "Height": 122
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "DIRIGERE servis",
+      "file": "dirigere.svg",
+      "sourceUrl": "https://www.dirigere.cz/wp-content/uploads/2026/03/dirigere_logo_orig.svg",
+      "sourcePage": "https://www.dirigere.cz/",
+      "sourceFilename": "dirigere.svg",
+      "sourceFile": "public/partners/originals/dirigere.svg",
+      "sourceSha256": "bc108339568c5725bf8758c6a4fe5d24ae1007ef4bd3e620cb444cb51127e073",
+      "finalSha256": "bc108339568c5725bf8758c6a4fe5d24ae1007ef4bd3e620cb444cb51127e073",
+      "sourceDimensions": {
+        "width": null,
+        "height": null,
+        "viewBox": "0 0 577.48 167.06",
+        "viewBoxPixels": [
+          0,
+          0,
+          577.48,
+          167.06
+        ]
+      },
+      "finalDimensions": {
+        "width": null,
+        "height": null,
+        "viewBox": "0 0 577.48 167.06",
+        "viewBoxPixels": [
+          0,
+          0,
+          577.48,
+          167.06
+        ]
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "ABNER",
+      "file": "abner.svg",
+      "sourceUrl": "https://abner.cz/wp-content/themes/abner/assets/images/logoboxed.svg",
+      "sourcePage": "https://abner.cz/",
+      "sourceFilename": "abner.svg",
+      "sourceFile": "public/partners/originals/abner.svg",
+      "sourceSha256": "a02ccbd38181122d804096c2235612858bb0d49358db5f5cd6618dd037c64078",
+      "finalSha256": "a02ccbd38181122d804096c2235612858bb0d49358db5f5cd6618dd037c64078",
+      "sourceDimensions": {
+        "width": "154",
+        "height": "87",
+        "viewBox": "0 0 154 87",
+        "viewBoxPixels": [
+          0,
+          0,
+          154,
+          87
+        ]
+      },
+      "finalDimensions": {
+        "width": "154",
+        "height": "87",
+        "viewBox": "0 0 154 87",
+        "viewBoxPixels": [
+          0,
+          0,
+          154,
+          87
+        ]
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "MS Robotics",
+      "file": "msrobotics.png",
+      "sourceUrl": "https://static.wixstatic.com/media/bc6ff3_fc5c0ed124fb42f6b2b2969c1b060bff~mv2.png",
+      "sourcePage": "https://www.msrobotics.cz/",
+      "sourceFilename": "msrobotics.png",
+      "sourceFile": "public/partners/originals/msrobotics.png",
+      "sourceSha256": "b1efe7ea4291e5237a62926f1c419d90310d0f12000f97711a4ae56c9d1cf892",
+      "finalSha256": "b1efe7ea4291e5237a62926f1c419d90310d0f12000f97711a4ae56c9d1cf892",
+      "sourceDimensions": {
+        "Width": 2612,
+        "Height": 444
+      },
+      "finalDimensions": {
+        "Width": 2612,
+        "Height": 444
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "CARGOdesign",
+      "file": "cargodesign.svg",
+      "sourceUrl": "https://www.cargodesign.cz/wp-content/uploads/2021/04/logo_full.svg",
+      "sourcePage": "https://www.cargodesign.cz/",
+      "sourceFilename": "logo_full.svg",
+      "sourceFile": "public/partners/originals/logo_full.svg",
+      "sourceSha256": "845b98b7641343fd3e10b33e9d32f858ecdf77204dca979894e94a015d0d593c",
+      "finalSha256": "845b98b7641343fd3e10b33e9d32f858ecdf77204dca979894e94a015d0d593c",
+      "sourceDimensions": {
+        "width": null,
+        "height": null,
+        "viewBox": "0 0 626.32 124.14",
+        "viewBoxPixels": [
+          0,
+          0,
+          626.32,
+          124.14
+        ]
+      },
+      "finalDimensions": {
+        "width": null,
+        "height": null,
+        "viewBox": "0 0 626.32 124.14",
+        "viewBoxPixels": [
+          0,
+          0,
+          626.32,
+          124.14
+        ]
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "ZETOR",
+      "file": "zetor.png",
+      "sourceUrl": "https://www.zetor.cz/data/files/loga/barevna/Zetor_logo_red.png",
+      "sourcePage": "https://www.zetor.cz/pro-media",
+      "sourceFilename": "zetor-logo.png",
+      "sourceFile": "public/partners/originals/zetor-logo.png",
+      "sourceSha256": "ef4c81f68af2c22f2038f3e736ceee86f6b381fb209cb77f85928861129f29f3",
+      "finalSha256": "ef4c81f68af2c22f2038f3e736ceee86f6b381fb209cb77f85928861129f29f3",
+      "sourceDimensions": {
+        "Width": 1000,
+        "Height": 399
+      },
+      "finalDimensions": {
+        "Width": 1000,
+        "Height": 399
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "Milacron",
+      "file": "milacron.png",
+      "sourceUrl": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/13299/assets/203974/large-6087b1a74c83be786a1544d6e009ff19.png",
+      "sourcePage": "https://milacron.prowly.com/presskits/logos",
+      "sourceFilename": "milacron-horizontal.png",
+      "sourceFile": "public/partners/originals/milacron-horizontal.png",
+      "sourceSha256": "175db5b4cfc860e318439b39da1d1378b2db9602c592c9baf6d96fb560c080e3",
+      "finalSha256": "175db5b4cfc860e318439b39da1d1378b2db9602c592c9baf6d96fb560c080e3",
+      "sourceDimensions": {
+        "Width": 960,
+        "Height": 208
+      },
+      "finalDimensions": {
+        "Width": 960,
+        "Height": 208
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "ELDIS",
+      "file": "eldis.png",
+      "sourceUrl": "https://d3pg233gy8q4jh.cloudfront.net/176/public/logo.png",
+      "sourcePage": "https://www.eldis.cz/",
+      "sourceFilename": "eldis.png",
+      "sourceFile": "public/partners/originals/eldis.png",
+      "sourceSha256": "b329687f43faa77936a8a75407cae7a8fd029b89605210380ad0ee0fd6c34cf8",
+      "finalSha256": "b329687f43faa77936a8a75407cae7a8fd029b89605210380ad0ee0fd6c34cf8",
+      "sourceDimensions": {
+        "Width": 256,
+        "Height": 190
+      },
+      "finalDimensions": {
+        "Width": 256,
+        "Height": 190
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "RETIA",
+      "file": "retia.svg",
+      "sourceUrl": "https://www.retia.eu/wp-content/uploads/2022/02/RETIA_logo1.svg",
+      "sourcePage": "https://www.retia.eu/",
+      "sourceFilename": "retia.svg",
+      "sourceFile": "public/partners/originals/retia.svg",
+      "sourceSha256": "ab8ea9211160dbc48752aab86f79e33e8b06b4b77ca1a9637cefe67d9ac358d2",
+      "finalSha256": "ab8ea9211160dbc48752aab86f79e33e8b06b4b77ca1a9637cefe67d9ac358d2",
+      "sourceDimensions": {
+        "width": "382",
+        "height": "62",
+        "viewBox": "0 0 382 62",
+        "viewBoxPixels": [
+          0,
+          0,
+          382,
+          62
+        ]
+      },
+      "finalDimensions": {
+        "width": "382",
+        "height": "62",
+        "viewBox": "0 0 382 62",
+        "viewBoxPixels": [
+          0,
+          0,
+          382,
+          62
+        ]
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "TATRA TRUCKS",
+      "file": "tatra.svg",
+      "sourceUrl": "https://www.tatratrucks.com/static/img/logo.svg",
+      "sourcePage": "https://www.tatratrucks.com/",
+      "sourceFilename": "tatra.svg",
+      "sourceFile": "public/partners/originals/tatra.svg",
+      "sourceSha256": "92a8d364341cf9857847254f9b55dcfb751fec0901672254c23adc851c952bd3",
+      "finalSha256": "92a8d364341cf9857847254f9b55dcfb751fec0901672254c23adc851c952bd3",
+      "sourceDimensions": {
+        "width": "168",
+        "height": "168",
+        "viewBox": "0 0 167.25 167.18",
+        "viewBoxPixels": [
+          0,
+          0,
+          167.25,
+          167.18
+        ]
+      },
+      "finalDimensions": {
+        "width": "168",
+        "height": "168",
+        "viewBox": "0 0 167.25 167.18",
+        "viewBoxPixels": [
+          0,
+          0,
+          167.25,
+          167.18
+        ]
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "Czechoslovak Group",
+      "file": "csg.svg",
+      "sourceUrl": "https://cdn.sanity.io/images/j8c4kujk/production/63ea31d0978710d2fc58cf470a21467ed31def9a-150x48.svg",
+      "sourcePage": "https://csg.com/en/",
+      "sourceFilename": "63ea31d0978710d2fc58cf470a21467ed31def9a-150x48.svg",
+      "sourceFile": "public/partners/originals/csg-group.svg",
+      "sourceSha256": "48e1d7edaea7829cee4b282155dd4b68048bd4a3ea53ef9c911ed376ac851998",
+      "finalSha256": "48e1d7edaea7829cee4b282155dd4b68048bd4a3ea53ef9c911ed376ac851998",
+      "sourceDimensions": {
+        "width": "150",
+        "height": "48",
+        "viewBox": "0 0 150 48",
+        "viewBoxPixels": [
+          0,
+          0,
+          150,
+          48
+        ]
+      },
+      "finalDimensions": {
+        "width": "150",
+        "height": "48",
+        "viewBox": "0 0 150 48",
+        "viewBoxPixels": [
+          0,
+          0,
+          150,
+          48
+        ]
+      },
+      "transformation": "none; byte-identical official CSG header wordmark asset, referenced by the official page as alt=\"CSG logo\""
+    },
+    {
+      "brand": "KARBOX",
+      "file": "karbox.png",
+      "sourceUrl": "https://www.karbox.cz/data/filecache/fd/logo_white.png",
+      "sourcePage": "https://www.karbox.cz/",
+      "sourceFilename": "karbox.png",
+      "sourceFile": "public/partners/originals/karbox.png",
+      "sourceSha256": "2aeadda182e638840fea975322874c19ac7b5dba1d9ffb7855a70465760db235",
+      "finalSha256": "2aeadda182e638840fea975322874c19ac7b5dba1d9ffb7855a70465760db235",
+      "sourceDimensions": {
+        "Width": 220,
+        "Height": 39
+      },
+      "finalDimensions": {
+        "Width": 220,
+        "Height": 39
+      },
+      "transformation": "none; final asset is byte-identical to locally preserved source"
+    },
+    {
+      "brand": "PARS NOVA A.S.",
+      "file": "pars-nova.gif",
+      "sourceUrl": "https://web.archive.org/web/20110718182837id_/http://www.parsnova.cz/skins/pars2/images/pars-nova-logo.gif",
+      "sourcePage": "https://web.archive.org/web/20110718182837id_/http://www.parsnova.cz/",
+      "sourceFilename": "pars-nova-logo.gif",
+      "sourceFile": "public/partners/originals/pars-nova.gif",
+      "sourceSha256": "0c6c9a98e758190b72083253ffcca636820a6d31d5f86b2ca2906a4f3479286f",
+      "finalSha256": "0c6c9a98e758190b72083253ffcca636820a6d31d5f86b2ca2906a4f3479286f",
+      "sourceDimensions": {
+        "Width": 108,
+        "Height": 50
+      },
+      "finalDimensions": {
+        "Width": 108,
+        "Height": 50
+      },
+      "transformation": "none; byte-identical historical logo fetched from the former official parsnova.cz site. Archived 2011 homepage title names Pars nova a.s.; its archived stylesheet loads this exact asset as the Pars Nova logo. Artwork contains the PARS wordmark and “člen skupiny ŠKODA” affiliation line."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,585 @@
+{
+  "registry": "src/photo-registry.json",
+  "authoritativeRegistry": "src/photo-registry.json (expanded with three additional supplied originals for four-photo service rows)",
+  "registrySha256": "83f84e695b7c1438584a89ed9053076d9abf375e5061b314613b13b2b7d9be5c",
+  "identityKey": "sourceSha256",
+  "services": {
+    "military": [
+      "military-01",
+      "military-02",
+      "military-03",
+      "military-04"
+    ],
+    "blasting": [
+      "blasting-01",
+      "blasting-02",
+      "blasting-03",
+      "blasting-04"
+    ],
+    "rail": [
+      "rail-01",
+      "rail-02",
+      "rail-03",
+      "rail-04"
+    ],
+    "fire": [
+      "fire-01",
+      "fire-02",
+      "fire-03",
+      "fire-04"
+    ],
+    "bodies": [
+      "bodies-01",
+      "bodies-02",
+      "bodies-03",
+      "bodies-04"
+    ],
+    "painting": [
+      "painting-01",
+      "painting-02",
+      "painting-03",
+      "painting-04"
+    ]
+  },
+  "defaultCollage": [
+    "military-02",
+    "bodies-02",
+    "painting-04",
+    "blasting-03",
+    "rail-03",
+    "fire-02",
+    "military-04",
+    "bodies-04",
+    "painting-08",
+    "military-05",
+    "bodies-05",
+    "painting-03",
+    "military-06",
+    "bodies-06",
+    "painting-09",
+    "painting-05",
+    "painting-06",
+    "painting-07"
+  ],
+  "categoryCatalog": {
+    "military": [
+      "military-01",
+      "military-02",
+      "military-03",
+      "military-04",
+      "military-05",
+      "military-06"
+    ],
+    "blasting": [
+      "blasting-01",
+      "blasting-02",
+      "blasting-03",
+      "blasting-04"
+    ],
+    "rail": [
+      "rail-01",
+      "rail-02",
+      "rail-03",
+      "rail-04"
+    ],
+    "fire": [
+      "fire-01",
+      "fire-02",
+      "fire-03",
+      "fire-04"
+    ],
+    "bodies": [
+      "bodies-01",
+      "bodies-02",
+      "bodies-03",
+      "bodies-04",
+      "bodies-05",
+      "bodies-06"
+    ],
+    "painting": [
+      "painting-01",
+      "painting-02",
+      "painting-03",
+      "painting-04",
+      "painting-05",
+      "painting-06",
+      "painting-07",
+      "painting-08",
+      "painting-09"
+    ]
+  },
+  "policy": {
+    "prominent": "Every service has four distinct source photographs. No repetitions within a row or across service rows. The existing 18-photo collage remains unchanged; some service photos also appear there because the rail and fire source sets each contain exactly four photographs.",
+    "catalog": "Category filters include the complete category catalog, including its four service photographs.",
+    "lightbox": "Opening a service strip uses only that strip; it never renders or changes the main collage.",
+    "order": "The collage opens with six different work areas. New FOTO work is preferred wherever available; rail and fire use the prepared older sources.",
+    "framing": "All cards and lightboxes use contain with unaltered prepared pixels: complete products and true paint colours. Native variant widths are deduplicated."
+  },
+  "placements": [
+    {
+      "id": "military-01",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.15 (1).jpeg",
+      "sourceSha256": "733204090bd9a3f7c4e66c45a1726165ef3d14e81975cec394aab6c7e8df304a",
+      "category": "military",
+      "placement": [
+        "service:military"
+      ],
+      "variants": [
+        "gallery/military/01-korba-zelena-celek-480.webp",
+        "gallery/military/01-korba-zelena-celek-960.webp",
+        "gallery/military/01-korba-zelena-celek-1920.webp"
+      ]
+    },
+    {
+      "id": "military-02",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.16.jpeg",
+      "sourceSha256": "066375b317da8f482e64c9e22c80a27c85a4947878953cc6acdb80cf1bbd548a",
+      "category": "military",
+      "placement": [
+        "service:military",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/military/02-korba-bocni-pohled-480.webp",
+        "gallery/military/02-korba-bocni-pohled-960.webp",
+        "gallery/military/02-korba-bocni-pohled-1920.webp"
+      ]
+    },
+    {
+      "id": "military-03",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.21 (2).jpeg",
+      "sourceSha256": "de1b11687518018da177ba663b4818905dbcc5c97ef4a99c0ed972de3e4cee06",
+      "category": "military",
+      "placement": [
+        "service:military"
+      ],
+      "variants": [
+        "gallery/military/03-obrnene-vozidlo-480.webp",
+        "gallery/military/03-obrnene-vozidlo-960.webp",
+        "gallery/military/03-obrnene-vozidlo-1920.webp"
+      ]
+    },
+    {
+      "id": "military-04",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.20 (1).jpeg",
+      "sourceSha256": "27109239b20a3d173eb0e1e9d29ec6e5dff0c0e1a952e6882dfe13cddf553d1a",
+      "category": "military",
+      "placement": [
+        "service:military",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/military/04-technicky-prives-480.webp",
+        "gallery/military/04-technicky-prives-960.webp",
+        "gallery/military/04-technicky-prives-1920.webp"
+      ]
+    },
+    {
+      "id": "military-05",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.24 (7).jpeg",
+      "sourceSha256": "295a0b3697dc28e77d334e7a0731177e24c7038e14efb07c93b46cf71fca46de",
+      "category": "military",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/military/05-vojensky-kontejner-480.webp",
+        "gallery/military/05-vojensky-kontejner-960.webp",
+        "gallery/military/05-vojensky-kontejner-1920.webp"
+      ]
+    },
+    {
+      "id": "military-06",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.15.jpeg",
+      "sourceSha256": "ea1c2915c1c3f124380b6159fe3ae5c7fd8e29133de03723f9434ddfa52b70b5",
+      "category": "military",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/military/06-interier-korby-480.webp",
+        "gallery/military/06-interier-korby-960.webp",
+        "gallery/military/06-interier-korby-1920.webp"
+      ]
+    },
+    {
+      "id": "blasting-01",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.14 (4).jpeg",
+      "sourceSha256": "870a07c9af48b1f04dc1bc7bb6645c4302e2f06dd768217e2411c8c5e7ce1a91",
+      "category": "blasting",
+      "placement": [
+        "service:blasting"
+      ],
+      "variants": [
+        "gallery/blasting/01-korba-priprava-480.webp",
+        "gallery/blasting/01-korba-priprava-960.webp",
+        "gallery/blasting/01-korba-priprava-1920.webp"
+      ]
+    },
+    {
+      "id": "blasting-02",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/01_tryskani/03_ocelovy_ram.webp",
+      "sourceSha256": "c2c8769b938f3b2a79df6ebc2381fd3f7e400e3a7255199a04cf68221dd0cdb4",
+      "category": "blasting",
+      "placement": [
+        "service:blasting"
+      ],
+      "variants": [
+        "gallery/blasting/02-ocelovy-ram-480.webp",
+        "gallery/blasting/02-ocelovy-ram-960.webp",
+        "gallery/blasting/02-ocelovy-ram-1920.webp"
+      ]
+    },
+    {
+      "id": "blasting-03",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/01_tryskani/04_ram_po_tryskani.webp",
+      "sourceSha256": "474ce5fa025ec1aac4789d53e5976326de80e3a254abe90cba63e8a6fedcce34",
+      "category": "blasting",
+      "placement": [
+        "service:blasting",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/blasting/03-ram-po-tryskani-480.webp",
+        "gallery/blasting/03-ram-po-tryskani-960.webp",
+        "gallery/blasting/03-ram-po-tryskani-1920.webp"
+      ]
+    },
+    {
+      "id": "rail-01",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/02_zeleznicni_technika/01_lokomotiva_zluta.webp",
+      "sourceSha256": "2449d69ffb2b0cf83ce78277f515d285c0781a275f96eb597dd40047d90699bb",
+      "category": "rail",
+      "placement": [
+        "service:rail"
+      ],
+      "variants": [
+        "gallery/rail/01-zluta-lokomotiva-480.webp",
+        "gallery/rail/01-zluta-lokomotiva-960.webp",
+        "gallery/rail/01-zluta-lokomotiva-1920.webp"
+      ]
+    },
+    {
+      "id": "rail-02",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/02_zeleznicni_technika/02_lokomotiva_modra.webp",
+      "sourceSha256": "dc5ccdd7a465ebc6013c769b6784a075900578cac925553d3405c056eef0f08e",
+      "category": "rail",
+      "placement": [
+        "service:rail"
+      ],
+      "variants": [
+        "gallery/rail/02-modra-lokomotiva-480.webp",
+        "gallery/rail/02-modra-lokomotiva-960.webp",
+        "gallery/rail/02-modra-lokomotiva-1920.webp"
+      ]
+    },
+    {
+      "id": "rail-03",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/02_zeleznicni_technika/04_udrzbove_vozidlo.webp",
+      "sourceSha256": "7173f9058a9ccd19a84c567f0d4c3e6027eeeeeeacc741c5b933ac2198f214a2",
+      "category": "rail",
+      "placement": [
+        "service:rail",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/rail/03-udrzbove-kolejove-vozidlo-480.webp",
+        "gallery/rail/03-udrzbove-kolejove-vozidlo-960.webp",
+        "gallery/rail/03-udrzbove-kolejove-vozidlo-1920.webp"
+      ]
+    },
+    {
+      "id": "fire-01",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/03_hasicska_technika/01_hasicsky_vuz.webp",
+      "sourceSha256": "c77cdeb83f62ae7b3961809b40bd2969ba3187c3cf17604b24c77b2da438e95c",
+      "category": "fire",
+      "placement": [
+        "service:fire"
+      ],
+      "variants": [
+        "gallery/fire/01-hasicsky-vuz-480.webp",
+        "gallery/fire/01-hasicsky-vuz-960.webp",
+        "gallery/fire/01-hasicsky-vuz-1920.webp"
+      ]
+    },
+    {
+      "id": "fire-02",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/03_hasicska_technika/02_hasicsky_special_bok.webp",
+      "sourceSha256": "d3a04f8d45c47193beabfa50b0527dd828b0c0c2b45bb1e33c2094e01c24f3c2",
+      "category": "fire",
+      "placement": [
+        "service:fire",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/fire/02-hasicsky-special-bok-480.webp",
+        "gallery/fire/02-hasicsky-special-bok-960.webp",
+        "gallery/fire/02-hasicsky-special-bok-1920.webp"
+      ]
+    },
+    {
+      "id": "fire-03",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/03_hasicska_technika/03_hasicsky_vuz_zima.webp",
+      "sourceSha256": "f21e951702abc5794ce1a2a0e36bcfef6b371364b5870934d0c0d7389dda35c8",
+      "category": "fire",
+      "placement": [
+        "service:fire"
+      ],
+      "variants": [
+        "gallery/fire/03-hasicsky-vuz-zima-480.webp",
+        "gallery/fire/03-hasicsky-vuz-zima-960.webp",
+        "gallery/fire/03-hasicsky-vuz-zima-1920.webp"
+      ]
+    },
+    {
+      "id": "bodies-01",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.17.jpeg",
+      "sourceSha256": "0292d16a024b475087899b4d4fec530f2af2a037225ab646e56853bc8857513a",
+      "category": "bodies",
+      "placement": [
+        "service:bodies"
+      ],
+      "variants": [
+        "gallery/bodies/01-zluty-kontejner-480.webp",
+        "gallery/bodies/01-zluty-kontejner-960.webp",
+        "gallery/bodies/01-zluty-kontejner-1920.webp"
+      ]
+    },
+    {
+      "id": "bodies-02",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.13 (1).jpeg",
+      "sourceSha256": "2cdcd71246f87a5e1da5017ffb24f2f4962a8383696bd3b5827ce01d079cc780",
+      "category": "bodies",
+      "placement": [
+        "service:bodies",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/bodies/02-modrobily-stanek-480.webp",
+        "gallery/bodies/02-modrobily-stanek-960.webp",
+        "gallery/bodies/02-modrobily-stanek-1920.webp"
+      ]
+    },
+    {
+      "id": "bodies-03",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.13.jpeg",
+      "sourceSha256": "8e59b56e9ad30b5b0bef65f61edf27ae3e25fab4498b95c904d194f4b42ef117",
+      "category": "bodies",
+      "placement": [
+        "service:bodies"
+      ],
+      "variants": [
+        "gallery/bodies/03-modra-nastavba-480.webp",
+        "gallery/bodies/03-modra-nastavba-960.webp",
+        "gallery/bodies/03-modra-nastavba-1920.webp"
+      ]
+    },
+    {
+      "id": "bodies-04",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.13 (6).jpeg",
+      "sourceSha256": "9942bcce908271ef37dcdd46369c99b6f62859685790e27199e274dd12ba3d00",
+      "category": "bodies",
+      "placement": [
+        "service:bodies",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/bodies/04-cervene-korby-480.webp",
+        "gallery/bodies/04-cervene-korby-960.webp",
+        "gallery/bodies/04-cervene-korby-1920.webp"
+      ]
+    },
+    {
+      "id": "bodies-05",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.18.jpeg",
+      "sourceSha256": "1a707844aabcd04e20939e6cccdb7e36f477e58b3243c35abcf3deeb41909fd8",
+      "category": "bodies",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/bodies/05-bila-korba-480.webp",
+        "gallery/bodies/05-bila-korba-960.webp",
+        "gallery/bodies/05-bila-korba-1920.webp"
+      ]
+    },
+    {
+      "id": "bodies-06",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.24 (4).jpeg",
+      "sourceSha256": "8519f325b046bb435c3c2306de43f19c691dc10b35c93ec3b7686cd6f4aeb53c",
+      "category": "bodies",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/bodies/06-bila-cisterna-480.webp",
+        "gallery/bodies/06-bila-cisterna-960.webp",
+        "gallery/bodies/06-bila-cisterna-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-01",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.16 (2).jpeg",
+      "sourceSha256": "add45d4b840c5c72b09c641f315a7019c544f83c257af44379d88b579b9a006f",
+      "category": "painting",
+      "placement": [
+        "service:painting"
+      ],
+      "variants": [
+        "gallery/painting/01-modra-prumyslova-skrin-480.webp",
+        "gallery/painting/01-modra-prumyslova-skrin-960.webp",
+        "gallery/painting/01-modra-prumyslova-skrin-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-02",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.13 (5).jpeg",
+      "sourceSha256": "894fcf915463854a34b257ac1a6e260a38c88d098770f6b4ac469582b763a604",
+      "category": "painting",
+      "placement": [
+        "service:painting"
+      ],
+      "variants": [
+        "gallery/painting/02-zluty-ram-480.webp",
+        "gallery/painting/02-zluty-ram-960.webp",
+        "gallery/painting/02-zluty-ram-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-03",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.17 (1).jpeg",
+      "sourceSha256": "d7d1e8dc51ba08f79c602b4d3fd2a925632b60be8c788f9694b8e07a93adca80",
+      "category": "painting",
+      "placement": [
+        "service:painting",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/painting/03-modry-kontejner-480.webp",
+        "gallery/painting/03-modry-kontejner-960.webp",
+        "gallery/painting/03-modry-kontejner-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-04",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.19 (2).jpeg",
+      "sourceSha256": "3de9e356318bc62ede297c93a264b8c57881e19a3c616ff182ddf1dee98cbe8c",
+      "category": "painting",
+      "placement": [
+        "service:painting",
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/painting/04-cervena-prumyslova-skrin-480.webp",
+        "gallery/painting/04-cervena-prumyslova-skrin-960.webp",
+        "gallery/painting/04-cervena-prumyslova-skrin-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-05",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.19.jpeg",
+      "sourceSha256": "5b98df8c0cedb7add2ccd84837f90c44ece2fd12c8af7c8673973a6e09a1ec34",
+      "category": "painting",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/painting/05-modra-technicka-skrin-480.webp",
+        "gallery/painting/05-modra-technicka-skrin-960.webp",
+        "gallery/painting/05-modra-technicka-skrin-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-06",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.20 (2).jpeg",
+      "sourceSha256": "99fa89bc4be18624bec1fcf627f72514fb570fc417541f8add7702f03d298752",
+      "category": "painting",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/painting/06-cerna-konstrukce-480.webp",
+        "gallery/painting/06-cerna-konstrukce-960.webp",
+        "gallery/painting/06-cerna-konstrukce-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-07",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.24 (1).jpeg",
+      "sourceSha256": "59ed8d79398a4660d6ef2c9d92ca9dcca1af5dca1e29005344bf6e4473587063",
+      "category": "painting",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/painting/07-detail-cerneho-povrchu-480.webp",
+        "gallery/painting/07-detail-cerneho-povrchu-960.webp",
+        "gallery/painting/07-detail-cerneho-povrchu-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-08",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.24 (5).jpeg",
+      "sourceSha256": "1a0d3765b3bddb282b91a5a68ec19f333b50933aa2c7ad2060175101e4b3dfa4",
+      "category": "painting",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/painting/08-zluta-leskla-skrin-480.webp",
+        "gallery/painting/08-zluta-leskla-skrin-960.webp",
+        "gallery/painting/08-zluta-leskla-skrin-1920.webp"
+      ]
+    },
+    {
+      "id": "painting-09",
+      "source": "FOTO/WhatsApp Image 2026-10-01 at 20.29.22.jpeg",
+      "sourceSha256": "ef72e79557ce1d23671db37742bcc17ec5e40518e42d2cca8b40ffb109d85ff9",
+      "category": "painting",
+      "placement": [
+        "defaultCollage"
+      ],
+      "variants": [
+        "gallery/painting/09-zelena-korba-480.webp",
+        "gallery/painting/09-zelena-korba-960.webp",
+        "gallery/painting/09-zelena-korba-1920.webp"
+      ]
+    },
+    {
+      "id": "blasting-04",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/01_tryskani/02_tryskani_jerab.webp",
+      "sourceSha256": "cd3d88e740866c8e815bd2e0403f94bf874adf364d6692a29e90fd18335d17d0",
+      "category": "blasting",
+      "placement": [
+        "service:blasting"
+      ],
+      "variants": [
+        "gallery/blasting/02_tryskani_jerab.webp"
+      ]
+    },
+    {
+      "id": "rail-04",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/02_zeleznicni_technika/03_lokomotiva_skoda.webp",
+      "sourceSha256": "e7e8d942ba47d111bc1d898fb8a9fa21a4996b6205a282a9541c229dadc71c36",
+      "category": "rail",
+      "placement": [
+        "service:rail"
+      ],
+      "variants": [
+        "gallery/rail/03_lokomotiva_skoda.webp"
+      ]
+    },
+    {
+      "id": "fire-04",
+      "source": "APTLAK_prezentace_fotky_2026-08-12/03_hasicska_technika/04_hasicsky_special_exterier.webp",
+      "sourceSha256": "b8df0351ab64b7a04e9a6b1194ce5576ab19971b05dc8dbc26e5049ade36115a",
+      "category": "fire",
+      "placement": [
+        "service:fire"
+      ],
+      "variants": [
+        "gallery/fire/04_hasicsky_special_exterier.webp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+BMP-2 photogrammetry 3D scan
+Author: pervonharke
+Source: https://sketchfab.com/3d-models/bmp-2-photogrammetry-3d-scan-fe516c430c3849fd995c9c8b89d587d1
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Adapted for APTLAK v3.0, September 2026: orientation and scale normalization,
+partial scanned floor removal, barrel scan cleanup, mesh simplification,
+reconstruction of lower contact track links and two exterior housings,
+original photographic textures retained, and animated surface restoration materials.
+The adaptation and use do not imply endorsement by the original author.
+Original copyright and attribution are also retained inside the GLB.

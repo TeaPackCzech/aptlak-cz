@@ -1,0 +1,13 @@
+/* Keep the fifth link visible at tablet widths and in the phone menu. */
+.header nav a.careers-nav { display:block; white-space:nowrap; }
+.header nav a[aria-current="page"] { color:var(--blue); }
+.header nav a[aria-current="page"]::after { transform:scaleX(1); }
+@media (min-width:901px) and (max-width:1200px) {
+ .header { gap:14px; }
+ .header > .brand { width:110px; }
+ .header nav { gap:14px; font-size:13px; }
+ .header-call { font-size:16px; gap:8px; }
+}
+@media (min-width:601px) and (max-width:900px) {
+ .header nav { gap:14px; }
+}

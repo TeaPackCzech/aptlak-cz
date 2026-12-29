@@ -1,0 +1,22 @@
+{
+  "name": "aptlak-final-video",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner",
+    "verify": "node --test scripts/video-process.test.mjs scripts/partner-sequence.test.mjs && npm run build && node scripts/check-production.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "2.9.0",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "4.4.1",
+    "@types/three": "0.185.1",
+    "typescript": "7.0.2",
+    "vite": "8.1.3"
+  }
+}

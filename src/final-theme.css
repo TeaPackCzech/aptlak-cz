@@ -1,0 +1,79 @@
+/* Approved final: Studio, exactly 60% white softening, no detail layer. */
+:root { --softening:.6; --muted:#475569; }
+html,body { background:#fff; }
+.hero,.content-section { isolation:isolate; background-color:#fff; }
+.design-backdrop { position:absolute; inset:0; z-index:-1; pointer-events:none; clip-path:inset(0); }
+.design-backdrop-art {
+ position:fixed; inset:0; pointer-events:none;
+ background-image:linear-gradient(rgb(255 255 255 / .6),rgb(255 255 255 / .6)),url('./decor/hala.png');
+ background-size:cover,cover;
+ background-position:center,center calc(50% + 10vh);
+ background-repeat:no-repeat;
+}
+.process > .design-backdrop { z-index:0; }
+.header { background:rgba(250,250,249,.96); }
+@media(max-width:900px) { .design-backdrop-art { background-size:cover,auto 100%; } }
+@media(min-width:901px) {
+ .hero { --intro-film-top:calc(24svh + (55svh - min(33.1875vw,55svh)) / 2); }
+ .hero-video-wrap { top:var(--intro-film-top); transform:none; }
+ .hero-copy { align-self:flex-start; margin-top:calc(var(--intro-film-top) - 96px); transform:none; padding-bottom:0; }
+}
+/* Reading contrast stays reliable across the selected photograph. */
+.partners h2,.partners-controls button,.stage-tabs button,.scene-coordinate,.section-heading h2 span { color:#475569; }
+.eyebrow,.service-name span,.service-index,.gallery-card p span,.location-number,.location-notes,.contact footer,.process-caption,.scene-coordinate,.hero-object-label { font-size:12px; line-height:1.5; }
+.hero-description,.service-row > p,.process-copy p,.location-access,.location-gps { font-size:14px; line-height:1.65; }
+.gallery-card p { font-size:13px; line-height:1.5; }
+.gallery-filters button,.stage-tabs button,.partners-controls button,.location-links a,.map-open { font-size:12px; }
+.service-name,.service-row > p,.contact-main,.contact-details,.locations-heading > div { min-width:0; }
+.contact-details strong { overflow-wrap:anywhere; }
+@media print { .design-backdrop { display:none; } }
+
+/* Final reading sizes, including more-specific historic mobile selectors. */
+body :is(.hero-actions .button,.hero-actions .text-link,.process-heading .eyebrow,.stage-number,.stage-tabs button span,.partners h2,.gallery-status,.contact-details > a > span,.contact-details > div > span,.contact footer p,.contact footer a,.contact footer button,.inquiry-dialog label,.form-note,.lightbox figcaption,.service-inquiry span:first-child) { font-size:12px; line-height:1.5; }
+body :is(h1,h2,h3) { line-height:1.16; }
+.header nav a.location-nav { font-size:inherit; }
+.hero-actions { flex-wrap:wrap; }
+.inquiry-dialog > .eyebrow { padding-right:34px; }
+.contact footer { height:auto; min-height:120px; flex-wrap:wrap; gap:18px 28px; padding:28px 0; }
+.contact-details > a { padding-right:32px; }
+.contact-details b { top:46px; }
+/* The hero uses natural rows: long text cannot collide with the customer strip. */
+@media(min-width:901px) and (orientation:landscape) {
+ .hero.hero { display:grid; grid-template-columns:48% minmax(0,1fr); align-items:start; row-gap:22px; height:auto; min-height:max(750px,calc(100svh - 100px)); padding:var(--intro-film-top) var(--pad) 26px; }
+ .hero > .hero-copy { grid-column:1; grid-row:1; width:100%; margin:0; align-self:start; }
+ .hero > .hero-video-wrap { grid-column:2; grid-row:1; position:relative; top:auto; right:auto; width:51vw; justify-self:end; margin-right:calc(-1 * var(--pad)); }
+ .hero > .hero-object-label { grid-column:2; grid-row:2; position:static; margin:0; justify-content:flex-end; }
+ .hero > .partners { grid-column:1 / -1; grid-row:3; position:relative; left:auto; right:auto; bottom:auto; margin:4px 0 0; }
+}
+@media(max-width:900px),(orientation:portrait) {
+ .hero { display:flex; flex-direction:column; height:auto; min-height:100svh; padding:calc(var(--hero-header-height) + 16px) var(--pad) 20px; }
+ .hero-copy { flex:0 0 auto; width:100%; margin:0; padding:0; }
+ .hero-video-wrap { position:relative; top:auto; left:auto; right:auto; flex:none; width:calc(100% + 2 * var(--pad)); height:clamp(180px,36svh,420px); min-height:180px; margin:12px calc(-1 * var(--pad)) 0; }
+ .hero-video-wrap video { width:100%; height:100%; max-height:none; object-fit:cover; object-position:25% center; }
+ .hero-object-label { position:static; margin:10px 0 12px; justify-content:center; }
+ .partners { position:relative; left:auto; right:auto; bottom:auto; width:100%; margin:0; }
+ .hero-actions { flex-wrap:wrap; gap:10px 16px; }
+ .process-sticky { gap:20px; }
+ .process-heading .eyebrow { max-width:100%; }
+}
+@media(max-width:650px) {
+ .gallery-grid.is-collage { grid-auto-rows:230px; }
+ .is-collage .gallery-card p { min-height:56px; }
+ .lightbox { padding:58px 18px 74px; }
+ .lightbox-prev,.lightbox-next { top:auto; bottom:18px; }
+ .lightbox figcaption { margin:16px 0 0; }
+ .inquiry-dialog { padding-top:62px; }
+}
+/* Keep inline heading text on separate, comfortably spaced lines. */
+.section-heading h2,.contact-main h2,.hero-copy h1,.process-copy h3 { line-height:1.16; }
+#motion-toggle,.stage-tag { font-size:12px; line-height:1.5; color:var(--ink); }
+.process-sticky { top:var(--process-sticky-top,0px); }
+/* Keep the original APTLAK blue; retain stronger neutral reading text. */
+:root { --muted:#182a42; --blue:#2354da; }
+.partners h2,.partners-controls button,.stage-tabs button,.scene-coordinate,.section-heading h2 span { color:var(--ink); }
+.contact footer #motion-toggle { font-size:12px; line-height:1.5; }
+::placeholder { color:#475569; opacity:1; }
+
+/* Navigation callouts: double the original typography and spacing. */
+.map-open { font-size:12px; padding:11px 14px; gap:24px; border-radius:7px; transform:scale(2); transform-origin:left bottom; max-width:calc((100% - 36px) / 2); }
+.map-open > span { font-size:17px; flex-shrink:0; }

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="cs">
+<head>
+ <meta charset="UTF-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1"/>
+ <meta name="robots" content="noindex,nofollow"/>
+ <meta name="theme-color" content="#f4f6f8"/>
+ <title>Správa realizací — APTLAK</title>
+ <link rel="icon" href="/brand/aptlak-528.png" type="image/png"/>
+</head>
+<body class="crm-page">
+ <header class="crm-header gallery-admin-header">
+  <a href="/" aria-label="APTLAK — hlavní stránka"><img src="/brand/aptlak-528.png" alt="APTLAK" width="132" height="55"/></a>
+  <a href="/#realizace">Zobrazit realizace na webu ↗</a>
+ </header>
+ <main class="crm-main gallery-admin">
+  <h1>Správa realizací</h1>
+  <nav class="crm-nav" aria-label="Správa webu">
+   <a href="/sprava-mist/">Volná místa</a>
+   <a href="/sprava-mist/navstevnost/">Návštěvnost webu</a>
+   <a href="/sprava-mist/realizace/" aria-current="page">Realizace</a>
+  </nav>
+  <p id="crm-status" role="status">Načítáme fotografie…</p>
+  <a id="gallery-login" href="/sprava-mist/" class="button blue" hidden>Přihlásit se do správy</a>
+  <div id="gallery-editor" class="gallery-editor" hidden>
+   <section id="gallery-preview" class="work gallery-preview" aria-label="Náhled veřejné sekce Realizace">
+    <div class="section-heading">
+     <div><p class="eyebrow">Za každým povrchem je práce</p><h2>Výsledek.<br/><span>V reálném světě.</span></h2></div>
+     <div>
+      <p>Skutečné díly. Skutečné realizace.</p>
+      <div class="gallery-filters" role="group" aria-label="Vyberte realizace">
+       <button type="button" data-gallery="all" aria-pressed="true" aria-controls="gallery">Vše</button>
+       <button type="button" data-gallery="military" aria-pressed="false" aria-controls="gallery">Vojenská</button>
+       <button type="button" data-gallery="blasting" aria-pressed="false" aria-controls="gallery">Tryskání</button>
+       <button type="button" data-gallery="rail" aria-pressed="false" aria-controls="gallery">Vlaková</button>
+       <button type="button" data-gallery="fire" aria-pressed="false" aria-controls="gallery">Hasičská</button>
+       <button type="button" data-gallery="bodies" aria-pressed="false" aria-controls="gallery">Nástavby</button>
+       <button type="button" data-gallery="painting" aria-pressed="false" aria-controls="gallery">Lakování</button>
+      </div>
+     </div>
+    </div>
+    <p id="gallery-status" class="gallery-status" role="status"></p>
+    <div id="gallery" class="gallery-grid" aria-label="Fotografie realizací"></div>
+    <p id="gallery-drop-end" class="gallery-drop-end">Přetáhněte sem fotku z knihovny a přidejte ji na konec.</p>
+   </section>
+   <aside class="gallery-library" aria-labelledby="gallery-library-title">
+    <h2 id="gallery-library-title">Knihovna fotek</h2>
+    <form id="gallery-upload">
+     <label for="gallery-files">Fotografie</label>
+     <input id="gallery-files" name="photos" type="file" accept="image/*,.heic,.heif" multiple required/>
+     <label for="gallery-category">Kategorie</label>
+     <select id="gallery-category" name="category" required><option value="">Vyberte kategorii</option></select>
+     <button type="submit" class="button blue">Přidat fotografie</button>
+    </form>
+    <p class="gallery-library-hint">Přetáhněte fotku na vybrané místo nebo použijte „Do mřížky“. Křížkem ji odeberete z webu. V knihovně zůstane.</p>
+    <p id="gallery-library-status"></p>
+    <ul id="gallery-library-list" aria-label="Fotografie v knihovně"></ul>
+   </aside>
+  </div>
+ </main>
+ <dialog id="lightbox" class="lightbox" aria-label="Detail realizace">
+  <button type="button" class="dialog-close" aria-label="Zavřít fotografii">×</button>
+  <button type="button" class="lightbox-prev" aria-label="Předchozí fotografie">←</button>
+  <figure><img id="lightbox-image" alt=""/><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure>
+  <button type="button" class="lightbox-next" aria-label="Další fotografie">→</button>
+ </dialog>
+ <script type="module" src="/src/crm-gallery.ts"></script>
+</body>
+</html>

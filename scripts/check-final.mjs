@@ -1,0 +1,14 @@
+import {readFile,readdir,mkdir,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const html=await readFile('dist/index.html','utf8');
+assert(html.includes('data-background="studio-60"')&&html.includes('data-detail="none"'));
+assert(!html.includes('preview-')&&!html.includes('design-preview'));
+const files=await readdir('dist/assets');const css=await readFile('dist/assets/'+files.find(f=>f.endsWith('.css')),'utf8');
+assert(css.includes('.6'));assert(!/preview-switcher|data-variant|data-detail=mlha|mist-/.test(css));
+const images=files.filter(f=>f.endsWith('.png'));assert.equal(images.length,1);assert(images[0].startsWith('hala-'));
+const current=await readFile('src/decor/hala.png');
+const reference=await readFile('../APTLAK-vyber-pozadi-detail-2026-10-21/src/decor/hala.png');assert.deepEqual(current,reference);
+assert.deepEqual(await readFile('dist/assets/'+images[0]),reference);
+const report={selection:'studio-60',detail:'none',switcher:false,studioSha256:createHash('sha256').update(current).digest('hex'),assets:files};
+await mkdir('qa',{recursive:true});await writeFile('qa/design-report.json',JSON.stringify(report,null,2));console.log('FINAL DESIGN PASS');

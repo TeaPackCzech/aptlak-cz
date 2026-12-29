@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="cs">
+<head>
+ <meta charset="UTF-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1"/>
+ <meta name="robots" content="noindex,nofollow"/>
+ <meta name="theme-color" content="#f4f6f8"/>
+ <title>Návštěvnost webu — APTLAK</title>
+ <link rel="icon" href="/brand/aptlak-528.png" type="image/png"/>
+</head>
+<body class="crm-page">
+ <header class="crm-header"><a href="/" aria-label="APTLAK — hlavní stránka"><img src="/brand/aptlak-528.png" alt="APTLAK" width="132" height="55"/></a><a href="/volna-mista/">Zobrazit volná místa ↗</a></header>
+ <main class="crm-main">
+  <h1>Návštěvnost webu</h1>
+  <nav class="crm-nav" aria-label="Správa webu"><a href="/sprava-mist/">Volná místa</a><a href="/sprava-mist/navstevnost/" aria-current="page">Návštěvnost webu</a><a href="/sprava-mist/realizace/">Realizace</a></nav>
+  <p id="crm-status" role="status">Načítáme návštěvnost…</p>
+  <a id="visit-login" href="/sprava-mist/" class="button blue" hidden>Přihlásit se do správy</a>
+  <section id="visit-report" aria-label="Přehled návštěvnosti" hidden>
+   <form id="visit-filter">
+    <label for="visit-date">Zobrazit den</label>
+    <input id="visit-date" type="date" required/>
+    <button type="submit" class="button blue">Načíst</button>
+   </form>
+   <div class="crm-panel visit-panel">
+    <dl class="visit-totals">
+     <div><dt>Počet návštěv</dt><dd id="visit-count">—</dd></div>
+     <div><dt>Průměrná doba</dt><dd id="visit-average">—</dd></div>
+    </dl>
+    <p class="visit-note">Počítá se doba, kdy byla stránka viditelná. Časy jsou uvedeny pro Prahu.</p>
+    <div id="visit-details" hidden>
+     <table class="visit-table" aria-label="Návštěvy za vybraný den">
+      <thead><tr><th scope="col">Čas příchodu</th><th scope="col">Doba na webu</th></tr></thead>
+      <tbody id="visit-rows"></tbody>
+     </table>
+     <div id="visit-pagination" class="visit-pagination" hidden>
+      <button id="visit-prev" type="button">Předchozí</button>
+      <span id="visit-page"></span>
+      <button id="visit-next" type="button">Další</button>
+     </div>
+    </div>
+   </div>
+  </section>
+ </main>
+ <script type="module" src="/src/crm-visits.ts"></script>
+</body>
+</html>

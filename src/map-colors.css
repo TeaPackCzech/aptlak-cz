@@ -1,0 +1,28 @@
+.map-colors { border:0; padding:0; margin:0 0 24px; min-width:0; }
+.map-colors legend { padding:0; margin-bottom:10px; font-size:13px; font-weight:600; color:var(--ink); }
+.map-color-options { display:flex; flex-wrap:wrap; gap:8px; }
+.map-color-options button { --swatch:#2354da; display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:44px; padding:10px 16px; border:1px solid #b8c3cf; border-radius:6px; background:#ffffffd9; color:var(--ink); font-size:14px; line-height:1.5; }
+.map-color-options button[data-map-color="zluta"] { --swatch:#ffc400; }
+.map-color-options button[data-map-color="zelena"] { --swatch:#00af45; }
+.map-color-options button[data-map-color="cervena"] { --swatch:#f02030; }
+.map-color-options button > span { width:12px; height:12px; border-radius:50%; background:var(--swatch); flex:none; }
+.map-color-options button[aria-pressed="true"] { border-color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink); background:white; font-weight:600; }
+.locations { --map-accent:#2354da; --map-route:#2354da; }
+.locations[data-map-color="zluta"] { --map-route:#ffc400; --map-accent:#846100; }
+.locations[data-map-color="zelena"] { --map-route:#00af45; --map-accent:#087d32; }
+.locations[data-map-color="cervena"] { --map-route:#f02030; --map-accent:#c71b29; }
+.locations .map-open { color:var(--map-accent); }
+.locations .location-map:hover .map-open { background:var(--map-accent); color:white; }
+.locations .route-key { background:var(--map-route); }
+@media(max-width:370px) { .map-color-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } .map-color-options button { padding:10px; } }
+.locations { --map-road:#9eb6ed; }
+.locations[data-map-color="zluta"] { --map-road:#ffe14a; }
+.locations[data-map-color="zelena"] { --map-road:#37cc65; }
+.locations[data-map-color="cervena"] { --map-road:#ff5a65; }
+.locations .road-key { background:var(--map-road); }
+.map-color-options button[data-map-color="mapy"] { --swatch:#149a48; }
+.location-live iframe { display:block; width:100%; height:auto; aspect-ratio:5 / 4; border:0; background:#f0f3f7; }
+.live-map-navigation { display:flex; align-items:center; justify-content:space-between; gap:24px; min-height:64px; padding:16px 20px; background:#fff; color:var(--blue); font-size:20px; font-weight:600; line-height:1.5; border-bottom:1px solid var(--line); }
+.live-map-navigation > span { font-size:28px; }
+.live-map-navigation:hover { background:var(--blue); color:#fff; }
+.locations :is(.location-map,.location-live,.location-notes,.map-route-hint)[hidden] { display:none; }

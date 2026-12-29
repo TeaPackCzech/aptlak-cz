@@ -1,0 +1,40 @@
+/* Customer marks sit below the introductory copy and film. */
+.hero{height:calc(100svh - 100px);min-height:750px;padding-bottom:160px}
+.hero-copy{padding-bottom:0}
+.hero-video-wrap{top:calc(50% - 50px)}
+.hero-object-label{bottom:200px}
+.partners{position:absolute;z-index:3;left:var(--pad);right:var(--pad);bottom:25px}
+.partners-heading{display:flex;align-items:center;justify-content:center;gap:18px;min-height:24px;margin-bottom:20px}
+.partners h2{font-size:13px;line-height:1.5;font-weight:400;letter-spacing:.02em;color:#a1a7af}
+.partners-controls{position:absolute;right:0;top:0;display:flex;gap:6px}
+.partners-controls button{padding:5px 8px;background:transparent;font-size:10px;color:#7b8490;text-decoration:underline;text-underline-offset:3px}
+.partners-controls button[hidden]{display:none}
+.partners-viewport{width:100%;overflow:hidden}
+.partners-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(18px,3vw,48px);align-items:center}
+.partner-slide{min-width:0;height:84px;display:flex;align-items:center;justify-content:center}
+.partner-slide img{display:block;width:auto;height:auto;max-width:min(180px,100%);max-height:80px;object-fit:contain}
+.partner-slide[data-brand="hzs"] img{max-width:60px;max-height:84px}
+.partners.js-ready .partners-list{display:flex;gap:0;will-change:transform}
+.partners.js-ready .partner-slide{box-sizing:border-box;padding:0 clamp(4px,1.5vw,24px)}
+.partners.js-ready .partner-slide[aria-hidden="true"] img{pointer-events:none}
+.partners.js-ready .partner-slide[data-brand="karbox"] img{background:#333;padding:5px;box-sizing:border-box}
+.partners.js-ready .partner-slide[data-brand="csg"] img{background:#333}
+.partners.js-ready .partner-slide[data-brand="abner"] img{background:#333;padding:5px;box-sizing:border-box}
+.partners.is-manual .partners-list{will-change:auto}
+.partners:not(.js-ready) .partner-slide:nth-child(n+6){display:none}
+@media(max-width:900px){
+  .hero{height:auto;min-height:0;padding-bottom:24px}
+  .hero-video-wrap{top:auto}
+  .hero-object-label{bottom:auto}
+  .partners{order:3;position:relative;left:auto;right:auto;bottom:auto;margin:12px 0 0;width:100%}
+  .partners-heading{margin-bottom:16px;position:relative}
+  .partners h2{font-size:12px}
+  .partners-controls{right:0;top:28px;z-index:1}
+  .partners-list{gap:0}
+}
+@media(max-width:500px){
+  .partners.js-ready .partner-slide{padding:0 4px}
+}
+@media(prefers-reduced-motion:reduce){
+  .partners.js-ready .partners-list{will-change:auto}
+}

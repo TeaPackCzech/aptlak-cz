@@ -1,0 +1,88 @@
+/* Phone controls are absent from the retained tablet and desktop layout. */
+.phone-menu-toggle { display:none; }
+/* The image's old +10vh offset exposed white below the shorter touch header. */
+@media (max-width:600px), (min-width:601px) and (max-width:1366px) and (orientation:portrait) and (pointer:coarse), (max-width:950px) and (max-height:500px) and (pointer:coarse) {
+ .design-backdrop-art { background-position:center,center; }
+}
+@media (max-width:600px), (max-width:950px) and (max-height:500px) and (pointer:coarse) {
+ .design-backdrop-art { background-size:cover,cover; }
+ :root { --hero-header-height:96px; }
+ html { scroll-padding-top:96px; }
+ .header { height:96px; display:grid; grid-template-columns:88px minmax(0,1fr) 44px; grid-template-rows:52px 44px; column-gap:8px; row-gap:0; padding:0 var(--pad); }
+ .header > .brand { width:88px; grid-column:1; grid-row:1; }
+ .header-call { grid-column:2; grid-row:1; justify-self:end; min-width:0; min-height:44px; font-size:14px; padding:0; gap:5px; }
+ .header-call svg { display:block; width:14px; height:14px; }
+ .phone-menu-toggle { grid-column:3; grid-row:1; display:flex; align-items:center; justify-content:center; width:44px; height:44px; background:transparent; border:1px solid #d9dfe6; border-radius:5px; }
+ .phone-menu-toggle svg { width:24px; height:24px; stroke-width:2; }
+ .phone-menu-toggle[aria-expanded="true"] .menu-open-icon,.phone-menu-toggle[aria-expanded="false"] .menu-close-icon { display:none; }
+ .header nav { display:none; position:absolute; top:100%; left:0; right:0; margin:0; padding:8px var(--pad) 12px; background:#fafaf9; border-bottom:1px solid #d9dfe6; box-shadow:0 12px 20px rgb(24 42 66 / .12); max-height:calc(100svh - 96px); overflow:auto; }
+ .header nav.is-phone-open { display:flex; flex-direction:column; gap:0; }
+ .header.header nav.is-phone-open a,.header.header nav.is-phone-open a.location-nav { display:block; font-size:15px; padding:13px 0; min-height:46px; }
+ .hero { height:100svh; height:100dvh; min-height:0; padding:calc(var(--hero-header-height) + 10px) var(--pad) max(10px,env(safe-area-inset-bottom)); gap:0; }
+ .hero-copy { flex:none; }
+ .hero-copy h1 { font-size:clamp(25px,3.8dvh,34px); margin:10px 0 12px; }
+ .hero-description { font-size:14px; line-height:1.5; }
+ .hero-actions { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); align-items:stretch; gap:10px; margin-top:12px; }
+ .hero-actions .button { min-width:0; min-height:44px; padding:10px 12px; gap:8px; white-space:normal; text-align:left; }
+ .hero-actions .text-link { min-width:0; min-height:44px; gap:7px; justify-content:space-between; }
+ .hero-actions .button span,.hero-actions .text-link span { flex-shrink:0; }
+ .hero-video-wrap { flex:1 1 0; height:auto; min-height:0; margin-top:8px; }
+ .hero-video-wrap video { height:100%; max-height:none; object-fit:cover; }
+ .partners { flex:none; margin:4px 0 0; }
+ .partners-heading { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:6px; min-height:32px; margin:0 0 4px; }
+ .partners-heading h2 { justify-self:start; letter-spacing:0; }
+ .partners-heading .hero-object-label { order:initial; position:static; margin:0; gap:4px; font-size:12px; line-height:1.25; text-align:center; max-width:138px; }
+ .partners-controls { position:static; justify-self:end; gap:4px; }
+ .partners-controls button { padding:6px 0; min-height:32px; }
+ .partner-slide { height:54px; }
+ .partner-slide img,.partner-slide[data-brand="hzs"] img { max-height:50px; }
+}
+@media (max-width:370px) {
+ .header { grid-template-columns:76px minmax(0,1fr) 44px; gap:6px; }
+ .header > .brand { width:76px; }
+ .header-call { font-size:13px; }
+ .header-call svg { display:none; }
+ .hero-copy h1 { font-size:25px; margin:8px 0; }
+ .hero-description { font-size:13px; }
+ .hero-actions { gap:8px; margin-top:10px; }
+ .hero-actions .button { padding:8px; gap:5px; }
+ .partners-heading { grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) auto; gap:5px; }
+ .partners-heading .hero-object-label { max-width:112px; }
+ .partners.is-manual .partners-heading { grid-template-columns:minmax(0,1fr) auto; }
+ .partners.is-manual .hero-object-label { grid-column:2; grid-row:1; }
+ .partners.is-manual .partners-controls { grid-column:1 / -1; grid-row:2; justify-self:end; margin-top:-5px; }
+}
+/* Landscape phones keep the copy beside the film, leaving a whole logo row. */
+@media (min-width:601px) and (max-width:950px) and (max-height:500px) and (pointer:coarse) {
+ .hero { display:grid; grid-template-columns:53% minmax(0,1fr); grid-template-rows:minmax(0,1fr) auto; column-gap:16px; padding-top:calc(var(--hero-header-height) + 8px); }
+ .hero-copy { grid-column:1; grid-row:1; align-self:center; }
+ .hero-copy h1 { font-size:24px; margin:6px 0; }
+ .hero-description { font-size:12px; }
+ .hero-actions { margin-top:7px; }
+ .hero-video-wrap { grid-column:2; grid-row:1; width:calc(100% + var(--pad)); height:100%; margin:0 calc(-1 * var(--pad)) 0 0; }
+ .partners { grid-column:1 / -1; grid-row:2; }
+ .partners-heading .hero-object-label { max-width:none; }
+ .partner-slide { height:44px; }
+ .partner-slide img,.partner-slide[data-brand="hzs"] img { max-height:40px; }
+}
+
+/* Leave the changing copy in the space above a stable, lower control row.
+   The minimum includes the original stage number, one title line and two
+   description lines. Typography and the video keep their existing sizes. */
+@media (max-width:600px), (max-width:950px) and (max-height:500px) and (pointer:coarse) {
+ .process-sticky { grid-template-rows:auto auto minmax(calc(77.2px + 1.16 * clamp(25px,7.2vw,32px)),1fr) auto; }
+ .process-controls { margin-top:34px; }
+}
+
+/* Retain a full introductory row on landscape phones as well; the older
+   partner stylesheet must not restore auto height or oversized logo rows. */
+@media (min-width:601px) and (max-width:950px) and (max-height:500px) and (pointer:coarse) {
+ .hero.hero { height:100dvh; min-height:0; display:grid; grid-template-columns:53% minmax(0,1fr); grid-template-rows:minmax(0,1fr) auto; column-gap:16px; row-gap:0; padding:calc(var(--hero-header-height) + 8px) var(--pad) 8px; }
+ .hero > .hero-video-wrap { min-height:0; height:100%; top:auto; transform:none; }
+ .hero > .partners { position:relative; left:auto; right:auto; bottom:auto; margin:0; }
+ .hero .partners-heading { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:6px; min-height:32px; margin:0 0 4px; }
+ .hero .partners-controls { position:static; justify-self:end; }
+ .hero .partners-heading h2 { justify-self:start; }
+ .hero .partner-slide { height:44px; }
+ .hero .partner-slide img,.hero .partner-slide[data-brand="hzs"] img { max-height:40px; }
+}

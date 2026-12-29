@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="cs">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><meta name="theme-color" content="#f4f6f8"/><title>Správa volných míst — APTLAK</title><link rel="icon" href="/brand/aptlak-528.png" type="image/png"/></head>
+<body class="crm-page">
+ <header class="crm-header"><a href="/" aria-label="APTLAK — hlavní stránka"><img src="/brand/aptlak-528.png" alt="APTLAK" width="132" height="55"/></a><a href="/volna-mista/">Zobrazit volná místa ↗</a></header>
+ <main class="crm-main">
+  <h1>Správa volných míst</h1>
+  <p id="crm-status" role="status" aria-live="polite">Načítáme přihlášení…</p>
+  <section id="crm-login" class="crm-panel" hidden aria-labelledby="login-title">
+   <h2 id="login-title">Přihlášení</h2>
+   <form id="login-form"><label>Uživatelské jméno<input name="username" autocomplete="username" required maxlength="100"/></label><label>Heslo<input name="password" type="password" autocomplete="current-password" required maxlength="256"/></label><button class="button blue" type="submit">Přihlásit se</button></form>
+  </section>
+  <section id="crm-dashboard" hidden aria-label="Správa pozic">
+   <div class="crm-toolbar"><p>Přihlášen: <strong>karel</strong></p><button id="logout" type="button">Odhlásit se</button></div>
+   <nav class="crm-nav" aria-label="Správa webu"><a href="/sprava-mist/" aria-current="page">Volná místa</a><a href="/sprava-mist/navstevnost/">Návštěvnost webu</a><a href="/sprava-mist/realizace/">Realizace</a></nav>
+   <button id="show-add" class="button blue" type="button" aria-expanded="false" aria-controls="add-panel">Přidat pozici <span aria-hidden="true">+</span></button>
+   <section id="add-panel" class="crm-panel" hidden aria-labelledby="add-title"><h2 id="add-title">Nová pracovní pozice</h2><form id="job-form"><label>Nadpis pozice<input name="title" required maxlength="120"/></label><label>Detail pozice<textarea name="detail" rows="6" required maxlength="8000"></textarea></label><div class="crm-form-actions"><button class="button blue" type="submit">Přidat</button><button id="cancel-add" type="button">Zrušit</button></div></form></section>
+   <h2 class="crm-list-title">Nabídka volných míst</h2>
+   <div id="crm-jobs"></div>
+  </section>
+ </main>
+ <script type="module" src="/src/crm.ts"></script>
+</body>
+</html>
